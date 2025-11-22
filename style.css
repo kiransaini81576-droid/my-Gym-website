@@ -1,0 +1,47 @@
+body{background-color: #F4CE14;}
+
+.tagline{font-size: 80px;
+    font-weight: 800;
+
+}
+
+.gallaryimg img{
+
+    height:600px;
+    aspect-ratio: 9/16;
+}
+
+.gallaryimg img:hover{
+    scale: 1.1;
+}
+
+.gallaryimg{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:50px;
+    padding:100px 0px;
+    object-fit: cover;
+
+    background-image: linear-gradient(white,yellow);
+}
+
+.sliderprofile{
+    height:100px;
+    width:100px ;
+    border-radius: 100px;
+}
+
+.brandes{
+    display: flex;
+    justify-content:space-evenly ;
+}
+
+.brandes img{
+    width:20%;
+    aspect-ratio: 1/1;
+    /* scale-down used to fit in frame */
+    object-fit: scale-down;
+    filter:invert(1);
+}
+
